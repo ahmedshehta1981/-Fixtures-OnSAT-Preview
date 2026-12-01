@@ -1,5 +1,5 @@
 'use strict';
-const APP_VERSION='v0.9-preview-isolated'
+const APP_VERSION='v0.9.1-preview-fix'
 const HOME='https://fixturessat.blogspot.com';
 const DAILY=['/p/match1.html','/p/match2.html','/p/match3.html'];
 const SATELLITES=[['Hotbird 13°E','/p/hotbird13e.html'],['BulgariaSat 1.9°E','/p/bulgariasat1e.html'],['Eutelsat 9°E','/p/eutelsat9e.html'],['Eutelsat 16°E','/p/eutelsat16e.html'],['Badr 26°E','/p/badr26e.html'],['Amos 4°W','/p/amos.html'],['Nilesat 7°W','/p/nilesat.html'],['Hispasat 30°W','/p/hispasat.html']];
